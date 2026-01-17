@@ -1,0 +1,38 @@
+# FastAPI Backend
+fastapi==0.109.0
+uvicorn[standard]==0.27.0
+python-multipart==0.0.6
+pydantic==2.5.3
+pydantic-settings==2.1.0
+
+# Streamlit Frontend
+streamlit==1.30.0
+plotly==5.18.0
+pandas==2.1.4
+
+# RAG & Vector DB
+langchain==0.1.0
+langchain-openai==0.0.2
+langchain-community==0.0.10
+chromadb==0.4.18
+sentence-transformers==2.2.2
+faiss-cpu==1.7.4
+
+# Document Processing
+PyPDF2==3.0.1
+python-docx==1.1.0
+
+# OpenAI & Embeddings
+openai==1.10.0
+cohere==4.47
+tiktoken==0.5.2
+
+# Utilities
+python-dotenv==1.0.0
+aiofiles==23.2.1
+httpx==0.26.0
+tenacity==8.2.3
+
+# Testing
+pytest==7.4.4
+pytest-asyncio==0.23.3
